@@ -11,7 +11,7 @@ Browser
   v
 IIS + ARR
   |-- *.php --------------> PHP FastCGI --------> SQL Server
-  `-- /api/* -------------> Tomcat 9 / Java ----> SQL Server
+  `-- /api/* -------------> Tomcat /11.0.30 / Java ----> SQL Server
 ```
 
 ## โครงสร้าง
@@ -37,7 +37,7 @@ EIS-DOCS/
 2. ติดตั้ง IIS, URL Rewrite, ARR และ PHP FastCGI ตาม `docs/DEPLOYMENT.md`
 3. วาง ExtJS 3.4 ที่ `app/public/assets/extjs/` (ไม่รวมใน repository เพราะ license)
 4. Build Java ด้วย `mvn clean package` ใน `backend/`
-5. Deploy `backend/target/eis-docs.war` ไป Tomcat 9 ที่ context `/eis-docs`
+5. Deploy `backend/target/eis-docs.war` ไป Tomcat 11.0.30 ที่ context `/eis-docs`
 6. ตั้ง IIS site root ไปที่ `app/public/` และใช้ `web.config` ที่อยู่ในโฟลเดอร์นั้น
 
 ## Health checks
